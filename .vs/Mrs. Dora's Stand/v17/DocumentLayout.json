@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmcustomerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:frmcustomerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:frmcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|c:\\users\\cash\\onedrive\\documents\\computer science\\csis2614\\code\\mrs. dora\u0027s stand\\frmperformance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:frmperformance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmcustomerdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:frmcustomerdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmplaceorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:frmplaceorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\form1.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:form1.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmplaceorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:frmplaceorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmmanageorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:frmmanageorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E0463963-23A6-43F6-BB11-E8BC96C1BDF8}|Mrs. Dora\u0027s Stand.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmPlaceOrder.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmPlaceOrder.Designer.cs",
+              "RelativeDocumentMoniker": "frmPlaceOrder.Designer.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmPlaceOrder.Designer.cs",
+              "RelativeToolTip": "frmPlaceOrder.Designer.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAYwHMAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:15:30.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmCustomerDetails.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmCustomerDetails.cs",
+              "RelativeDocumentMoniker": "frmCustomerDetails.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmCustomerDetails.cs [Design]",
+              "RelativeToolTip": "frmCustomerDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:54:44.849Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmControl.cs",
+              "RelativeDocumentMoniker": "frmControl.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmControl.cs [Design]",
+              "RelativeToolTip": "frmControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:01:52.387Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmPerformance.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmPerformance.cs",
+              "RelativeDocumentMoniker": "frmPerformance.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmPerformance.cs [Design]",
+              "RelativeToolTip": "frmPerformance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T19:22:52.086Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmCustomerDetails.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmCustomerDetails.Designer.cs",
+              "RelativeDocumentMoniker": "frmCustomerDetails.Designer.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmCustomerDetails.Designer.cs",
+              "RelativeToolTip": "frmCustomerDetails.Designer.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:34:44.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\Form1.resx",
+              "RelativeToolTip": "Form1.resx",
+              "ViewState": "AgIAANx9BAAAAAAAAAAAAOl9BAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-06T18:38:05.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmPlaceOrder.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmPlaceOrder.cs",
+              "RelativeDocumentMoniker": "frmPlaceOrder.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmPlaceOrder.cs [Design]",
+              "RelativeToolTip": "frmPlaceOrder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T19:24:10.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmManageOrders.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmManageOrders.cs",
+              "RelativeDocumentMoniker": "frmManageOrders.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\frmManageOrders.cs [Design]",
+              "RelativeToolTip": "frmManageOrders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T19:27:19.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\Mrs. Dora\u0027s Stand\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T19:20:07.371Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

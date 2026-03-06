@@ -1,0 +1,24 @@
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\Mrs.Dora_s_Stand.exe.config
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\Mrs.Dora_s_Stand.exe
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\Mrs.Dora_s_Stand.pdb
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs. Dora's Stand.csproj.AssemblyReference.cache
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.frmLogin.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.frmManageOrders.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.frmPerformance.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.frmPlaceOrder.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.Properties.Resources.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs. Dora's Stand.csproj.GenerateResource.cache
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs. Dora's Stand.csproj.CoreCompileInputs.cache
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.exe
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.pdb
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.frmControl.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.frmCustomerDetails.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs. Dor.0715A155.Up2Date
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\Bunifu.Licensing.dll
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\Newtonsoft.Json.dll
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\System.CodeDom.dll
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\Newtonsoft.Json.xml
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\bin\Debug\System.CodeDom.xml
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.CustomerTaskcard.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.OrderTaskcard.resources
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\Mrs. Dora's Stand\obj\Debug\Mrs.Dora_s_Stand.exe.config
